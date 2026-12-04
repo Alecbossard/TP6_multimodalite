@@ -1,4 +1,6 @@
-# TP6 — Multimodalité en sortie
+# TP 6 — Fission multimodale
+
+**Alec Bossard et Guilhem Carmouze · UPSSITECH, 5A SRI · IHM**
 
 Mini-moteur de fission multimodale en HTML, CSS et JavaScript, réalisé d’après les
 [consignes du TP](https://github.com/truillet/upssitech/blob/master/SRI/5A/IHM/TP/lab6_multimodalite.md).
@@ -8,7 +10,7 @@ Mini-moteur de fission multimodale en HTML, CSS et JavaScript, réalisé d’apr
 Ouvrir `index.html` dans Edge ou Chrome sur ordinateur, avec le son activé.
 Aucune installation, compilation ou serveur n’est nécessaire.
 La synthèse utilise l’API vocale du navigateur et les voix disponibles sur la machine.
-Une voix française locale est sélectionnée en priorité ; les voix « Online » nécessitent Internet.
+Une voix française locale est sélectionnée en priorité. Les voix « Online » nécessitent Internet.
 
 Le document **Toulouse** est chargé au démarrage. Son texte vient de
 [l’exemple fourni](https://github.com/truillet/upssitech/blob/master/SRI/5A/IHM/TP/Code/Toulouse.html)
@@ -116,13 +118,10 @@ les paramètres prosodiques, la pause/reprise, le retour au début, la fin de le
 les changements de document et de mode, les événements tardifs et les erreurs vocales.
 La synthèse y est simulée pour piloter les événements de manière reproductible.
 
-Vérifié le 4 novembre 2026 sous Edge 156 sur Windows : 30 tests réussis et lecture
-complète de Toulouse dans les quatre modes avec la voix locale Microsoft Hortense
-(120 segments démarrés et terminés dans l’ordre, sorties vocales et braille contrôlées).
-Pause/reprise, retour au début, changements de mode et de voix, import pendant une
-lecture, fichier vide et ouverture d’une seconde fenêtre ont également été testés.
+Les **30 tests passent** dans Chromium. Sur le poste du TP, le binôme a validé
+la lecture de Toulouse dans les quatre modes avec la voix locale Microsoft Hortense.
 
 Pour tester les sorties réelles, ouvrir `index.html` et lire Toulouse dans chaque mode.
 Vérifier en particulier que le gras ralentit et renforce la voix en mode prosodique,
-que les titres indiquent leur niveau sur la plage, et que celle-ci redevient vide pour
-le texte normal. Essayer aussi pause/reprise et retour au début pendant une phrase.
+que les titres indiquent leur niveau sur la plage et que celle-ci redevient vide pour
+le texte normal dans les modes concurrent et synergique braille. Essayer aussi pause/reprise et retour au début pendant une phrase.
